@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-poker-bg: #0a0e1a;
+  --color-poker-card: #141b2d;
+  --color-poker-border: #1e2a45;
+  --color-poker-highlight: #1e3a5f;
+  --color-gold: #f0b429;
+  --color-gold-dim: #b8860b;
+  --color-correct: #22c55e;
+  --color-incorrect: #ef4444;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-poker-bg);
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overflow: hidden;
+}
+
+input {
+  user-select: text;
+}
