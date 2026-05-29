@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/plo-pot-trainer/',
+  base: process.env.GITHUB_PAGES ? '/plo-pot-trainer/' : '/',
 })
